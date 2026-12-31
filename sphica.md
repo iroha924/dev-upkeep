@@ -30,7 +30,7 @@
 | https://code.claude.com/docs/en/skills.md | フロントマター、`disallowed-tools`、`$ARGUMENTS` |
 | https://learn.chatgpt.com/docs/changelog | 直近 8 日の版は全部。それより前は同じ語で探す（`.md` を付けると 404 になる） |
 | https://learn.chatgpt.com/docs/hooks.md | 同上のイベントと欄、hook の信頼 |
-| https://learn.chatgpt.com/docs/build-plugins.md | Codex の `plugin.json` |
+| https://developers.openai.com/plugins/build/plugins.md | Codex の `plugin.json` |
 | https://learn.chatgpt.com/docs/extend/mcp.md | MCP サーバーの設定 |
 | https://learn.chatgpt.com/docs/build-skills.md | `SKILL.md`、`agents/openai.yaml` |
 

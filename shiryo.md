@@ -30,7 +30,7 @@
 | https://code.claude.com/docs/en/skills.md | フロントマター、説明文の長さ |
 | https://code.claude.com/docs/en/sub-agents.md | プラグインの agent、`tools`、背景実行で消えるツール |
 | https://learn.chatgpt.com/docs/changelog | 直近 8 日の版は全部。それより前は同じ語で探す（`.md` を付けると 404 になる） |
-| https://learn.chatgpt.com/docs/build-plugins.md | Codex が読む `plugin.json` と marketplace の場所と形 |
+| https://developers.openai.com/plugins/build/plugins.md | Codex が読む `plugin.json` と marketplace の場所と形 |
 | https://learn.chatgpt.com/docs/build-skills.md | `SKILL.md` |
 | https://learn.chatgpt.com/docs/agent-configuration/subagents.md | `spawn_agent`、書き込みの制限の引き継ぎ |
 | https://learn.chatgpt.com/docs/agent-approvals-security.md | サンドボックスの外で動かす承認 |
