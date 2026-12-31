@@ -16,7 +16,8 @@
 | https://learn.chatgpt.com/docs/sandboxing/auto-review.md | 自動承認レビュー |
 | https://learn.chatgpt.com/docs/config-file/config-reference.md | `config.toml` のキーと既定 |
 | https://learn.chatgpt.com/docs/web-search.md | Web 検索の既定 |
-| https://developers.openai.com/api/docs/guides/latest-model.md | 今の既定のモデルと使い方の案内 |
+| https://learn.chatgpt.com/docs/models.md | Codex の今の既定（推奨）のモデル。どのカードを読むかはここと変更履歴で決める |
+| https://developers.openai.com/api/docs/guides/latest-model.md | モデルの使い方の案内。API 向けなので、Codex の既定の根拠にはしない |
 | https://deploymentsafety.openai.com/ | システムカードの一覧。既定のモデルのカード本体まで読む |
 
 足りないときは、https://learn.chatgpt.com/docs/llms.txt から関係するページを探す。役で効くキーをソースで確かめるときは、`raw.githubusercontent.com/openai/codex/<commit SHA>/<パス>` を読む。
@@ -52,7 +53,7 @@
 ### agents（`agents/*.toml`）
 
 - 資料: subagents.md
-- 必須のキーと、役で効くキーが変わっていないか。効かないキーは、検査が落とす
+- 必須のキーと、役で効くキーが変わっていないか。検査が見るのはいちばん上の階層のキーだけなので、`[features]` などの表の中は資料と照らす
 - 役で書き込みや検索を制限できるようになったら候補にする。今はできないので、指示で頼んでいる
 - モデルと effort を書く案は却下済み
 
