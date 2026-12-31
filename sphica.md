@@ -24,8 +24,8 @@
 |---|---|
 | https://code.claude.com/docs/en/changelog.md | 直近 8 日の版は全部。それより前は、hook、plugin、MCP、skill、transcript の語で探す |
 | https://code.claude.com/docs/en/hooks.md | イベント、matcher、入力と出力の欄、timeout |
-| https://code.claude.com/docs/en/plugins-reference.md | `plugin.json`、`userConfig`、置き場所、環境変数 |
-| https://code.claude.com/docs/en/plugin-marketplaces.md | `marketplace.json`、`git-subdir`、更新のされ方 |
+| https://code.claude.com/docs/en/plugins/manifest-reference.md | `plugin.json`、`userConfig`、置き場所、環境変数 |
+| https://code.claude.com/docs/en/plugins/create-marketplace.md | `marketplace.json`、`git-subdir`、更新のされ方 |
 | https://code.claude.com/docs/en/mcp.md | プラグインの MCP サーバー、ツールの名前、返答の大きさの上限 |
 | https://code.claude.com/docs/en/skills.md | フロントマター、`disallowed-tools`、`$ARGUMENTS` |
 | https://learn.chatgpt.com/docs/changelog | 直近 8 日の版は全部。それより前は同じ語で探す（`.md` を付けると 404 になる） |
