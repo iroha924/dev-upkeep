@@ -1,9 +1,9 @@
 ---
 kind: plan
-status: draft
+status: approved
 codex_session: 01a2ca0a-706e-73f0-863f-940167107f39
 codex_rounds: 4
-approved_at:
+approved_at: 2026-12-31
 ---
 
 # dev-claude と dev-codex の設定を毎週点検し、直せるものを PR にする
@@ -131,4 +131,4 @@ approved_at:
 
 ## 変更履歴
 
-- 2026-12-31 / 初版 / Codex と議論して作成 / Go 待ち
+- 2026-12-31 / 初版 / Codex と議論して作成 / 2026-12-31 に承認
