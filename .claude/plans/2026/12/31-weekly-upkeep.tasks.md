@@ -31,13 +31,14 @@ base: main
   - コミット: `docs: 週次点検の共通の手順を書く`
   - 結果: `plan の 1〜10 と procedure.md の照合` → 抜けと矛盾なし。plan に無い細部として、調査未完了のときに PR を作った場合の数え方を足した
 
-- [ ] T02: dev-claude と dev-codex の点検項目を書く
+- [x] T02: dev-claude と dev-codex の点検項目を書く
   - 種別: 追加
   - 計画: S2
   - 依存: T01（必須資料と報告の決まりを参照する）
   - 変更: `claude.md`, `codex.md`
   - 完了条件: 2 つのファイルの URL を全部開く `curl -sSL -D - -o /dev/null -w '%{http_code} %{url_effective}\n' <URL>` → 全部 200 で、途中の Location と最後の URL がどれも plan の許可ドメインに入っている
   - コミット: `docs: 対象ごとの公式資料と点検項目を書く`
+  - 結果: `curl -sSL -D - -o /dev/null -w '%{http_code} %{url_effective}\n' <URL>` → 27 件が全部 200、転送は 0 件、どれも許可ドメインの中。Codex のソースは commit SHA で変わるので場所だけを書いた
 
 ## P2: 公開リポジトリの準備と保護
 
