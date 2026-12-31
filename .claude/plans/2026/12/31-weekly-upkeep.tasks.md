@@ -62,13 +62,14 @@ base: main
 
 AI に push を許す前に、main を PR 必須にし、判断の記録と案内を実態に合わせる。
 
-- [ ] T03: 両リポジトリの文書を直して保護を足し、必要な保護を README に書く
+- [x] T03: 両リポジトリの文書を直して保護を足し、必要な保護を README に書く
   - 種別: 変更
   - 計画: S3
   - 依存: T01（事前に承認する範囲を同じ内容で書く）
   - 変更: `README.md`
   - 完了条件: `plan の A3、A1、A2 の順に流す` → 公開の 2 リポジトリは A3・A1・A2 を満たし、文書の PR がマージされている。dev-upkeep は保護を作れたか、作れずに SHA で固定すると決めたかが README に書いてある
   - コミット: `docs: 対象リポジトリに要る保護を書く`
+  - 結果: `plan の A3、A1、A2 の順に確認` → 両リポジトリの PR で `test`（app 15368）が必須として成功し、API に pull_request と required_status_checks が出て、main への空の push は GH013 で拒否された。dev-claude #115 と dev-codex #35 をマージ。dev-upkeep も PR 必須にできたので SHA の固定は使わない
 
 ## P3: クラウドで動かす
 
