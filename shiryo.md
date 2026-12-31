@@ -26,7 +26,8 @@
 | https://code.claude.com/docs/en/changelog.md | 直近 8 日の版は全部。それより前は、plugin、marketplace、skill、subagent、sandbox の語で探す |
 | https://code.claude.com/docs/en/plugins/manifest-reference.md | `plugin.json`、agents と skills の置き場所 |
 | https://code.claude.com/docs/en/plugins/cli-reference.md | `claude plugin` のコマンドとオプション |
-| https://code.claude.com/docs/en/plugins/create-marketplace.md | `marketplace.json`、更新のされ方 |
+| https://code.claude.com/docs/en/plugins/create-marketplace.md | `marketplace.json` |
+| https://code.claude.com/docs/en/plugins/host-marketplace.md | 更新のされ方 |
 | https://code.claude.com/docs/en/skills.md | フロントマター、説明文の長さ |
 | https://code.claude.com/docs/en/sub-agents.md | プラグインの agent、`tools`、背景実行で消えるツール |
 | https://learn.chatgpt.com/docs/changelog | 直近 8 日の版は全部。それより前は同じ語で探す（`.md` を付けると 404 になる） |
